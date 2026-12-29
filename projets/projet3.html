@@ -25,6 +25,7 @@
                     <a style="border-top: none;" href="#present">Présentation du projet</a>
                     <a href="#mod">Système de modération</a>
                     <a href="#game">Système de jeu</a>
+                    <a href="#eco">Système d'économie</a>
                 </div>
             </div>
 
@@ -81,6 +82,21 @@
                     <li><code>untimeout [utilisateur] [raison]</code>: L'<b>utilisateur</b> n'est plus exclue du serveur pour une certaines <b>raisons</b>.</li>
                 </ul>
 
+                <h2>Punition</h2>
+
+                <p>
+                    Le système de punition sert intégralement à faire retenir une sanction à l'un des membres. Lors de l'application sur un membre, celui ci n'aura accès à aucun salon le temps de sa punition.<br>
+                    Pour ceux étant "punis", ils devront réécrire 50 fois une phrase que le modérateur voudra le faire retenir. Par la suite, chaque message compte pour un point, ou non si il respecte pas les conditions.<br>
+                </p>
+
+                <blockquote>
+                    Petite particularité, afin d'éviter le copier coller, chaque phrase devra être composer de 10 fautes (un caractère qui n'est pas le même).
+                </blockquote>
+
+                <ul>
+                    <li><code>punition [utilisateur] [raison] [message]</code>: L'<b>utilisateur</b> est puni du serveur pour une certaines <b>raisons</b>, il devra réécrire le <b>message</b> 50 fois.</li>
+                </ul>
+
                 <h2>Expulsion et Avertissement</h2>
 
                 <p>
@@ -118,12 +134,38 @@
                     La recette est généré par IA, avec une clé d'API Gémini.
                 </blockquote>
             </div>
+
+            <!-- Système d'économie -->
+            <div class="carte" id="eco">
+                <h1>Système d'économie</h1>
+
+                <p>
+                    Le système d'économie repose sur ceci: Chaque message reçoit 2 crédits à la personne qui a envoyer.
+                </p>
+
+                <hr>
+
+                <h2>Afficher l'argent</h2>
+
+                <p>
+                    Le système posssède deux commandes pour afficher l'argent, l'une qui sera la vôtre, et l'autre qui sera pour afficher les membres les plus "riches".
+                </p>
+
+                <ul>
+                    <li><code>argent [utilisateur]</code>: Affiche l'argent de l'<b>utilisateur</b>.</li>
+                    <li><code>classement</code>: Affiche les <u>10</u> premiers membres les plus riches du serveur.</li>
+                </ul>
+
+                <blockquote>
+                    Note: L'argent afficher, n'affiche pas le rang que vous posséder parmis le classement général.
+                </blockquote>
+            </div>
         </main>
 
         <footer>
             <p>© 2026 KishiNight Production</p>
             <p>Contact <a href="mailto:kishirednight@gmail.com">kishirednight@gmail.com</a></p>
-            <p>Version 1.0.0.0</p>
+            <p>Version 1.0.1.0</p>
         </footer>
 
         <script>
